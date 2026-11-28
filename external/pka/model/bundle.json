@@ -1,0 +1,9 @@
+{
+  "name": "per-site Chemprop ensemble + enumerator (v1)",
+  "y_mean": 6.246462432480925,
+  "n_models": 3,
+  "source_model": "site_chemprop",
+  "exported": "2026-10-08T21:09:02",
+  "n_training_molecules": 24032,
+  "teacher_free_energies": "Uni-pKa (via pKahub) used only for B0 benchmark / optional distillation"
+}

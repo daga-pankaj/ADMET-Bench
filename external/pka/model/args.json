@@ -1,0 +1,19 @@
+{
+  "processed": "processed",
+  "out_dir": "models/site_chemprop",
+  "n_models": 3,
+  "epochs": 80,
+  "patience": 12,
+  "batch_size": 128,
+  "lr": 0.0005,
+  "hidden": 300,
+  "depth": 4,
+  "dropout": 0.1,
+  "device": "mps",
+  "seed": 0,
+  "distill_weight": 0.0,
+  "distill_per_epoch": 40000,
+  "teacher_c": 6.531,
+  "workers": 4,
+  "eval_only": true
+}
